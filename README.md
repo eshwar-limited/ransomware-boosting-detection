@@ -4,8 +4,6 @@
 This repository contains a machine learning project dedicated to classifying and detecting ransomware using advanced tree-based and boosting algorithms. The project utilizes various implementations of ensemble methods to find the most accurate model for identifying ransomware based on extracted system and file features.
 
 ## Models Evaluated
-- **Decision Trees** (Baseline & Feature Importance)
-- **Random Forest** (Feature Selection via RFE)
 - **Gradient Boosting Classifier**
 - **AdaBoost Classifier** 
 - **XGBoost Classifier**
